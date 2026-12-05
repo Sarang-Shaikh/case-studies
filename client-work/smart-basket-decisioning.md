@@ -2,7 +2,7 @@
 
 > Client details are anonymised.
 
-| | |
+| Item | Detail |
 |---|---|
 | **Type** | Client engagement |
 | **Client** | UK trade supplies platform (electrical, plumbing, HVAC) |
