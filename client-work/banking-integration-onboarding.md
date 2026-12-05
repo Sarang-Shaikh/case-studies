@@ -2,7 +2,7 @@
 
 > Client and partner details are anonymised.
 
-| | |
+| Item | Detail |
 |---|---|
 | **Type** | Employer engagement |
 | **Company** | Australian fintech serving insolvency, lending and credit management |
