@@ -1,6 +1,6 @@
 # OrderPing and ReturnPing: post-purchase automation on WhatsApp
 
-| | |
+| Item | Detail |
 |---|---|
 | **Type** | Own product |
 | **Domain** | E-commerce, D2C, conversational automation |
