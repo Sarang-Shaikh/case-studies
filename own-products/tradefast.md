@@ -1,6 +1,6 @@
 # TradeFast: AI agents for electricians
 
-| | |
+| Item | Detail |
 |---|---|
 | **Type** | Own venture |
 | **Domain** | Trades, AI agents, compliance |
