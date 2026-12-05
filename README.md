@@ -1,8 +1,8 @@
 # :card_index_dividers: Case Studies
 
-![Case studies](https://img.shields.io/badge/case%20studies-14-0F766E?style=flat-square)
+![Case studies](https://img.shields.io/badge/case%20studies-13-0F766E?style=flat-square)
 ![Client work](https://img.shields.io/badge/client%20work-8%20anonymised-475569?style=flat-square)
-![Own products](https://img.shields.io/badge/own%20products-6-2563EB?style=flat-square)
+![Own products](https://img.shields.io/badge/own%20products-5-2563EB?style=flat-square)
 
 Case studies from 16+ years as a product lead and business and systems analyst across AI, search, loyalty, payments, cloud, conversational commerce and growth.
 
