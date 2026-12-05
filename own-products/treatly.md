@@ -1,6 +1,6 @@
 # Treatly: WhatsApp-native AI loyalty and real-time offers
 
-| | |
+| Item | Detail |
 |---|---|
 | **Type** | Own venture |
 | **Domain** | Loyalty, offers, conversational commerce |
