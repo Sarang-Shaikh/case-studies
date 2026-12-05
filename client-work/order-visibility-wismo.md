@@ -2,7 +2,7 @@
 
 > Client details are anonymised.
 
-| | |
+| Item | Detail |
 |---|---|
 | **Type** | Client engagement |
 | **Client** | Australian furniture and homewares retailer |
@@ -44,7 +44,7 @@ A central reconciliation data store with 1 API in front of it.
 | Webhook management | 2 | Push status changes to consumers |
 | Analytics | 2 | Contact drivers and order ageing |
 | Admin | 2 | Operations and support |
-| **Total** | **13** | |
+| **Total** | **13** | 1 API for every consumer |
 
 Fulfilment pathways covered: warehouse to customer delivery, warehouse to customer pickup, warehouse to store to customer, store direct to customer.
 
