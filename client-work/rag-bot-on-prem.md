@@ -2,7 +2,7 @@
 
 > Client details are anonymised.
 
-| | |
+| Item | Detail |
 |---|---|
 | **Type** | Client engagement |
 | **Product** | Retrieval-augmented generation (RAG) bot |
