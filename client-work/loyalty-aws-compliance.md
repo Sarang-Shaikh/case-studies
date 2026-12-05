@@ -2,7 +2,7 @@
 
 > Client details are anonymised.
 
-| | |
+| Item | Detail |
 |---|---|
 | **Type** | Client proposal |
 | **Client** | Greenfield B2B2C loyalty platform |
