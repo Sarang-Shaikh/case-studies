@@ -2,7 +2,7 @@
 
 > Client details are anonymised.
 
-| | |
+| Item | Detail |
 |---|---|
 | **Type** | Client engagement, long-running programme |
 | **Client** | European fuel, electricity and EV charging company, about 60 stations |
