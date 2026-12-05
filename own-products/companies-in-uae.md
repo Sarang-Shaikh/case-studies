@@ -1,6 +1,6 @@
 # Companies in UAE: funnel metrics from traffic to WhatsApp to sale
 
-| | |
+| Item | Detail |
 |---|---|
 | **Type** | Own product |
 | **Product** | Companies in UAE, a directory with details on companies in the UAE |
