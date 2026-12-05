@@ -2,7 +2,7 @@
 
 > Client details are anonymised.
 
-| | |
+| Item | Detail |
 |---|---|
 | **Type** | Client engagement |
 | **Client** | A bank, through an enterprise AI firm building AI co-workers for regulated industries |
