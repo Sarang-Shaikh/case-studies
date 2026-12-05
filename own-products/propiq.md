@@ -1,6 +1,6 @@
 # PropIQ: AI property investment intelligence on WhatsApp
 
-| | |
+| Item | Detail |
 |---|---|
 | **Type** | Own product |
 | **Domain** | Proptech, personal finance, conversational AI |
