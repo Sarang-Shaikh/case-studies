@@ -1,5 +1,6 @@
 # :card_index_dividers: Case Studies
 
+[![Docs check](https://github.com/Sarang-Shaikh/case-studies/actions/workflows/docs-check.yml/badge.svg)](https://github.com/Sarang-Shaikh/case-studies/actions/workflows/docs-check.yml)
 ![Case studies](https://img.shields.io/badge/case%20studies-13-0F766E?style=flat-square)
 ![Client work](https://img.shields.io/badge/client%20work-8%20anonymised-475569?style=flat-square)
 ![Own products](https://img.shields.io/badge/own%20products-5-2563EB?style=flat-square)
