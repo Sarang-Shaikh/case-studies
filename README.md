@@ -47,6 +47,8 @@ Client names, supplier names, internal system names, people and commercial figur
 
 ## Related
 
+- [requirements-elicitation](https://github.com/Sarang-Shaikh/requirements-elicitation): 3 more case studies on how the requirements were collected for the bank, retailer and fuel retailer engagements
+- [process-maps](https://github.com/Sarang-Shaikh/process-maps): as-is and to-be maps modelled on these engagements
 - [ai-product-playbook](https://github.com/Sarang-Shaikh/ai-product-playbook): templates for AI and LLM features
 - [ba-systems-toolkit](https://github.com/Sarang-Shaikh/ba-systems-toolkit): requirements, evals, integration, automation and UAT resources
 
